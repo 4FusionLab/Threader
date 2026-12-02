@@ -1,4 +1,6 @@
-# 4FusionLab · Fusion Add-in Template
+# Threader
+
+<p align="center"><img src="docs/assets/logo.png" width="104" alt="Threader logo"></p>
 
 [Русская версия](README.ru.md)
 

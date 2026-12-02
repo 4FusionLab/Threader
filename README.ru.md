@@ -1,4 +1,6 @@
-# 4FusionLab · Шаблон аддина Autodesk Fusion
+# Threader
+
+<p align="center"><img src="docs/assets/logo.png" width="104" alt="Логотип Threader"></p>
 
 [English](README.md)
 
